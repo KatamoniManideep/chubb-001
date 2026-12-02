@@ -1,2 +1,2 @@
-Feature : Account Management
-Requirement : Account Creation
+Feature: Account Management
+Requirement: Account Creation
